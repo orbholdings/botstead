@@ -2,7 +2,15 @@
 
 Botstead is a managed workspace for hosting your own AI assistants. Connect a supported model, create assistants for different jobs, and give them a cloud computer when they need a browser or desktop.
 
-The hosted pilot at [botstead.farmlyfe.co.uk](https://botstead.farmlyfe.co.uk/) is invite-only. This repository is public, but the app source and self-hosting instructions haven’t been published here yet.
+The hosted pilot at [botstead.farmlyfe.co.uk](https://botstead.farmlyfe.co.uk/) is invite-only. This repository contains the pilot documentation; the app source and self-hosting package haven’t been published yet.
+
+## Guides
+
+- [Cloud computer setup](docs/self-host-sandbox-providers.md)
+- [Accounts and sign-in](docs/self-host-accounts.md)
+- [Troubleshooting](docs/troubleshooting.md)
+- [Self-hosting status](docs/self-host.md)
+- [Changelog](CHANGELOG.md)
 
 ## Upstream
 
